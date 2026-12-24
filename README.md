@@ -10,6 +10,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -22,6 +23,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/shariqmunir99/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -43,4 +45,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/shariqmunir99/leetcode/tree/main/0319-bulb-switcher/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 <!---LeetCode Topics End-->
