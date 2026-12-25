@@ -2,18 +2,25 @@ class Solution:
     def flipLights(self, n: int, presses: int) -> int:
         
 
-
-        # if presses >= n:
-        #     return 2 ** n
-
         if n >= 4 and presses >= 4:
             return 8
 
-        if presses >= n:
-            return 2**n
+
+        if n in [3, 4] and presses == 2: 
+            return 7
+
+        if n >= 4 and presses == 1:
+            return 4
+
+        if presses == 1:
+            return n + presses 
+            
         if presses < 1:
             return 1
 
+        if presses >= n:
+            return 2 ** n
+            
         statuses = set()
 
 
