@@ -30,10 +30,12 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shariqmunir99/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/shariqmunir99/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shariqmunir99/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/shariqmunir99/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -43,6 +45,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/shariqmunir99/leetcode/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/shariqmunir99/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -63,4 +66,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shariqmunir99/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
