@@ -7,16 +7,19 @@
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/shariqmunir99/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -62,6 +65,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
