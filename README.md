@@ -20,6 +20,7 @@
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/shariqmunir99/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,6 +30,7 @@
 | ------- | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/shariqmunir99/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/shariqmunir99/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -49,6 +51,7 @@
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/shariqmunir99/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/shariqmunir99/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/shariqmunir99/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
