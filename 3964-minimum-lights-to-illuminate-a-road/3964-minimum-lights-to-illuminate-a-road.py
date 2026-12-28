@@ -13,7 +13,6 @@ class Solution:
                 if outstanding:
                     outstanding = max(0, outstanding - light)
                     if outstanding:
-                        print("Unconvered land:" , i + 1, outstanding) 
                         plots.append(outstanding)
                         # New plot of un-illuminated area 
                         outstanding = 0
@@ -21,12 +20,10 @@ class Solution:
                 continue
            
             if maxx > 0: 
-                print("Max Used: ", i + 1)
                 maxx -= 1
             else:           
                 outstanding += 1
             
-        print(plots)
         if outstanding:
             plots.append(outstanding)
 
