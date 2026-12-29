@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/shariqmunir99/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/shariqmunir99/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
@@ -61,6 +62,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,8 +80,21 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/shariqmunir99/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/shariqmunir99/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
