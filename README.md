@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/shariqmunir99/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shariqmunir99/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3842-toggle-light-bulbs](https://github.com/shariqmunir99/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -13,6 +14,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -30,6 +32,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/shariqmunir99/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3894-traffic-signal-color](https://github.com/shariqmunir99/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -75,6 +78,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shariqmunir99/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shariqmunir99/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
